@@ -5,8 +5,8 @@
   <a href="https://iamsamith.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-iamsamith.com-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:hello@samith.dev">
-    <img src="https://img.shields.io/badge/Email-hello%40samith.dev-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email" />
+  <a href="mailto:hello@iamsamith.com">
+    <img src="https://img.shields.io/badge/Email-hello%40iamsamith.com-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
